@@ -5,6 +5,15 @@
     <link>https://shamon.net/</link>
     <description>Release feed for Shamon macOS updates.</description>
     <item>
+      <title>Version 0.1.1</title>
+      <link>https://shamon.net/</link>
+      <pubDate>Mon, 30 Nov 2026 09:17:00 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15.0</sparkle:minimumSystemVersion>
+      <enclosure url='https://download.shamon.net/version/0.1.1+10' type='application/octet-stream' length='133345356' sparkle:edSignature='lYcrEmqIQhFhKnIqCFKHcST8CMDWkb2xEHuGH7ZsjSFbMc9UCXADiR14dLseGY0UbVSVwEP39QmuIrfCOS+hBA=='/>
+    </item>
+    <item>
       <title>Version 0.1.0</title>
       <link>https://shamon.net/</link>
       <pubDate>Fri, 27 Nov 2026 04:08:22 +0000</pubDate>
