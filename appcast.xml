@@ -5,6 +5,17 @@
     <link>https://shamon.net/</link>
     <description>Release feed for Shamon macOS updates.</description>
     <item>
+      <title>Version 0.2.2</title>
+      <link>https://shamon.net/</link>
+      <pubDate>Wed, 23 Dec 2026 06:08:30 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:releaseNotesLink>https://shamon.net/release-notes/0.2.2+16.html</sparkle:releaseNotesLink>
+      <enclosure url='https://download.shamon.net/version/0.2.2+16' type='application/octet-stream' length='58987036' sparkle:edSignature='X4HdnevgIE4ZKsGPyWDkHXRKHS/yi1fS8GaqkdzhwDznLB2Zq8nwH8sztVIkr7ZgF0kzrkj5G/m4oZoZPR6XDA=='/>
+    </item>
+    <item>
       <title>Version 0.2.1</title>
       <link>https://shamon.net/</link>
       <pubDate>Wed, 23 Dec 2026 03:40:46 +0000</pubDate>
